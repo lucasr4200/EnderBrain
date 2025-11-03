@@ -1,0 +1,39 @@
+# Python bytecode/cache
+__pycache__/
+*.py[cod]
+*.so
+
+# venvs & env tooling
+.env
+.venv/
+venv/
+minerl-venv/
+
+#build/ packaging leftovers
+*.egg-info/
+build/
+dist/
+
+#Training outputs & checkpoints
+artifacts/
+checkpoints/
+logs/
+runs/
+*.pt
+*.pth
+*.ckpt
+
+# Data / scratch
+data/
+*.log
+*.tmp
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/

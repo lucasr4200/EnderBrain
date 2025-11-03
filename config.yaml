@@ -1,0 +1,35 @@
+seed: 42
+log_dir: runs/20251029-231850
+save_dir: checkpoints/20251029-100608
+model_name: dqn_treechop
+checkpoint_every_episodes: 25
+
+env_id: MineRLTreechop-v0
+frame_size: [64, 64]
+frame_skip: 8
+num_stack: 4
+gray: true
+cam_pitch: 10
+cam_yaw: 10
+prefer_backends: [minerl, gym_minecraft]
+verbose_env: true
+max_episode_steps: 4000
+
+lr: 5e-5
+gamma: 0.99
+epsilon_start: 1.0
+epsilon_end: 0.05
+epsilon_decay_steps: 5_000_000
+
+batch_size: 32
+train_freq: 4
+learning_starts: 100_000
+target_update: 5_000
+max_steps_total: 10_000_000
+replay_capacity: 1_000_000
+n_step: 5
+per_alpha: 0.6
+per_beta_start: 0.4
+per_beta_steps: 3_000_000
+per_eps: 1.0e-6
+resume_from:

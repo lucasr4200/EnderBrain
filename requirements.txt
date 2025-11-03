@@ -1,0 +1,8 @@
+# Core
+# gymnasium for wrappers; if using minerl, it bundles/needs older gym; prefer our wrappers.
+gymnasium>=0.29.1
+numpy>=1.26
+torch>=2.2
+tensorboard>=2.17
+opencv-python>=4.9
+pyyaml>=6.0
