@@ -1,8 +1,17 @@
-# Core
-# gymnasium for wrappers; if using minerl, it bundles/needs older gym; prefer our wrappers.
-gymnasium>=0.29.1
+# Core numerics & DL
 numpy>=1.26
 torch>=2.2
-tensorboard>=2.17
-opencv-python>=4.9
 pyyaml>=6.0
+
+# Logging / monitoring
+tensorboard>=2.17
+
+# Environments & wrappers
+gym==0.21.*            # MineRL supports gym<=0.21
+gymnasium>=0.29.1      # Used by mock environment wrappers
+minerl==0.4.4          # Java 8 required; provides MineRLTreechop-v0
+gym-minecraft>=0.1.0   # Optional ARM-native fallback backend
+
+# Vision & media utilities
+opencv-python>=4.9
+imageio>=2.33

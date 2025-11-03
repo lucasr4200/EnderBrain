@@ -37,3 +37,39 @@ data/
 .pytest_cache/
 .coverage
 htmlcov/
+### Python artifacts
+__pycache__/
+*.py[cod]
+*.so
+
+### Environments
+.env
+.venv/
+venv/
+minerl-venv/
+
+### Packaging / builds
+*.egg-info/
+build/
+dist/
+
+### Training outputs
+artifacts/
+checkpoints/
+logs/
+runs/
+*.ckpt
+*.pt
+*.pth
+
+### Temp / scratch files
+data/
+*.log
+*.tmp
+
+### Tooling
+.vscode/
+.idea/
+
+### OS
+.DS_Store
