@@ -7,11 +7,12 @@ pyyaml>=6.0
 tensorboard>=2.17
 
 # Environments & wrappers
-gym==0.21.*            # MineRL supports gym<=0.21
-gymnasium>=0.29.1      # Used by mock environment wrappers
-minerl==0.4.4          # Java 8 required; provides MineRLTreechop-v0
-gym-minecraft>=0.1.0   # Optional ARM-native fallback backend
+gym==0.18.3                               # MineRL requires Gym <0.20
+gymnasium>=0.29.1                         # Used by mock / compatibility wrappers
+./minerl; python_version < "3.11"         # Local patched MineRL (needs Python ≤3.10 & Java 8)
+gym-minecraft>=0.1.0; sys_platform == "linux"   # Optional ARM-native backend (Linux-only)
 
 # Vision & media utilities
 opencv-python>=4.9
-imageio>=2.33
+Pillow<=8.2.0
+imageio>=2.9,<2.10
