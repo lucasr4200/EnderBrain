@@ -150,9 +150,3 @@ tensorboard --logdir runs --port 6006 --host localhost
 - **`No module named 'minerl.utils'`** – remove shadow copies of `minerl/`, reinstall the patched 0.4.4 tarball.
 - **Headless display errors** – start `vncserver :1 -depth 24` (or Xvfb) and export `DISPLAY=:1`.
 - **Pillow build failures** – install `libjpeg-dev`, `zlib1g-dev`, `libfreetype6-dev`, then reinstall Pillow 8.2.0.
-
----
-
-## License
-
-TBD – add your license of choice here if applicable.
