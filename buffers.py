@@ -1,12 +1,9 @@
-"""Replay buffer implementations."""
-
 from collections import deque
 from dataclasses import dataclass
 import numpy as np
 
 
 class _SumTree:
-    """Classic binary indexed tree for sampling by priority."""
 
     def __init__(self, capacity: int):
         self.capacity = int(capacity)
@@ -55,7 +52,7 @@ class PERConfig:
 
 
 class ReplayBuffer:
-    """Prioritized n-step replay buffer with uniform fallback when alpha=0."""
+    """Prioritized n-step replay buffer with uniform fallback"""
 
     def __init__(
         self,
@@ -103,6 +100,7 @@ class ReplayBuffer:
         t = min(self.beta_frames, max(0, int(step)))
         return min(1.0, self.beta_start + (1.0 - self.beta_start) * (t / self.beta_frames))
 
+
     # --------------------------
     # N-step helpers
     # --------------------------
@@ -130,6 +128,7 @@ class ReplayBuffer:
         obs, act = self._n_buffer[0][0], self._n_buffer[0][1]
         R, next_obs, done_flag, discount = self._compute_n_step()
         self._add(obs, act, R, next_obs, done_flag, discount)
+
 
     # --------------------------
     # Core API
@@ -216,6 +215,7 @@ class ReplayBuffer:
     def _update_priority(self, idx: int, priority: float) -> None:
         priority = max(priority, self.eps)
         self.tree.update(idx, priority)
+
 
     # --------------------------
     # Persistence helpers

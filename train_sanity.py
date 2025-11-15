@@ -3,7 +3,7 @@ import time
 import math
 import numpy as np
 
-# Optional: read config.yaml if present
+# read config.yaml if present
 CFG_PATH = "config.yaml"
 cfg = {}
 if os.path.exists(CFG_PATH):
@@ -43,7 +43,7 @@ def main():
     episodes = 0
     t0 = time.time()
 
-    obs = env.reset()  # Gym 0.21 → single return
+    obs = env.reset()  # Gym 0.21 -> single return
     for t in range(steps):
         a = act_space.sample()
         obs, r, done, info = env.step(a)  # Gym 0.21 tuple

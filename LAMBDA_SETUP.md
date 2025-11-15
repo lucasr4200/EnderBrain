@@ -1,6 +1,6 @@
 # Lambda GPU Training Setup
 
-Use this checklist to reproduce the working MineRL environment on a fresh **Lambda Labs** GPU instance (Ubuntu 22.04 + Lambda Stack). Replace placeholders like `<PUBLIC_IP>` or `<user>` with your values.
+Use this checklist to reproduce the working MineRL environment on a fresh **Lambda Labs** GPU instance (Ubuntu 22.04 + Lambda Stack). Replace placeholders like `<PUBLIC_IP>` or `<user>` with your values. It can be run on other remote GPU instances with the same techniques, though connecting into other services may work differently. Consult the website of your remote service of choice for more information.
 
 ## 1. SSH In
 

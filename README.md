@@ -153,12 +153,6 @@ tensorboard --logdir runs --port 6006 --host localhost
 
 ---
 
-## Contributing
-
-PRs and issues are welcome. For new environments or backends, ensure both local (macOS) and headless (Ubuntu) workflows continue to function. Please run `train_sanity.py` before submitting changes touching the env stack.
-
----
-
 ## License
 
 TBD – add your license of choice here if applicable.
